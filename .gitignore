@@ -1,0 +1,7 @@
+build
+cellular_automaton
+*.h5
+*.png
+*.mp4
+*.gif
+test*
